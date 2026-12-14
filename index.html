@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stampa 3D Prototipi — Servizio Rapido e Professionale</title>
+  <meta name="description" content="Servizio di stampa 3D rapido e professionale su Prusa CORE One+ Gen 2. PLA, PETG, preventivi gratuiti da .STEP/.3MF/.STL e consegna a mano.">
+  <meta name="theme-color" content="#0B0C0E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="top-accent-bar" aria-hidden="true"></div>
+
+  <!-- 1. STATO DEL SERVIZIO IN TEMPO REALE -->
+  <header class="status-header" id="top">
+    <div class="container status-bar-inner">
+      <div class="status-pill" id="status-pill" data-state="active" role="status" aria-live="polite">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span class="status-label" id="status-label">Attivo</span>
+        <span class="status-sep" aria-hidden="true">·</span>
+        <span class="status-detail" id="status-detail">Consegne in 24–48h direttamente in uni</span>
+      </div>
+
+      <nav class="top-nav" aria-label="Navigazione sezioni">
+        <a href="#materiali">Materiali</a>
+        <a href="#come-funziona">Come funziona</a>
+        <a href="#file">Guida file</a>
+        <a href="#specs">Stampante</a>
+        <a href="#prezzi">Prezzi</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <a class="nav-cta-mini js-wa-link" href="https://wa.me/393331694845?text=Ciao!%20Vorrei%20una%20stima%20per%20una%20stampa%203D" target="_blank" rel="noopener noreferrer">
+        WhatsApp
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. HERO & CONTATTI RAPIDI -->
+    <section class="hero-section">
+      <div class="container hero-frame">
+        <span class="crosshair crosshair-tr" aria-hidden="true">+</span>
+        <span class="crosshair crosshair-bl" aria-hidden="true">+</span>
+
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <h1 class="hero-title">
+              <span class="title-white">STAMPA 3D</span>
+              <span class="title-orange">PROTOTIPI</span>
+            </h1>
+
+            <p class="hero-tagline">
+              <span>RAPIDA.</span>
+              <span class="accent">AFFIDABILE.</span>
+              <span>PREZZO COMPETITIVO.</span>
+            </p>
+
+            <div class="hero-divider" aria-hidden="true"></div>
+
+            <p class="hero-lead">
+              Dal file CAD al modello fisico per esami, studi di forma, revisioni e componenti funzionali.
+              Consegna a mano direttamente in università.
+            </p>
+
+            <div class="cta-stack">
+              <a class="btn btn-primary js-wa-link" href="https://wa.me/393331694845?text=Ciao!%20Vorrei%20una%20stima%20per%20una%20stampa%203D" target="_blank" rel="noopener noreferrer">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2m5.81 14.07c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.13.1-1.82-.12-.42-.13-.96-.31-1.66-.61-2.92-1.26-4.82-4.21-4.96-4.4-.15-.2-1.18-1.57-1.18-3 0-1.43.75-2.13 1.02-2.42.27-.29.59-.36.79-.36h.57c.18 0 .43-.07.67.51.24.59.84 2.04.91 2.19.07.15.12.32.02.52-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.02 1.12 1 2.07 1.31 2.37 1.46.3.15.47.12.64-.07.18-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.72.81 2.01.96.3.15.49.22.56.34.07.12.07.7-.17 1.38Z"/></svg>
+                <span>Scrivi su WhatsApp</span>
+              </a>
+
+              <a class="btn btn-secondary js-email-link" href="mailto:marcongiovanni03@gmail.com?subject=Preventivo%20stampa%203D%20%E2%80%94%20file%20in%20allegato">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"/></svg>
+                <span>Invia file via Email</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <p class="hero-visual-kicker">UN RISULTATO ALL'ALTEZZA DEL TUO PROGETTO</p>
+            <div class="printer-stage">
+              <div class="printer-glow" aria-hidden="true"></div>
+              <img
+                src="img/prusa-core-one-plus.png"
+                alt="Stampante 3D Prusa CORE One+ Gen 2 a camera chiusa durante la stampa"
+                width="1200"
+                height="1200"
+                loading="eager"
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. DISPONIBILITA FILAMENTI E COLORI "LIVE" -->
+    <section class="section" id="materiali">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">// DISPONIBILITÀ FILAMENTI LIVE</p>
+          <h2>Cosa è pronto subito e cosa su richiesta</h2>
+        </div>
+
+        <div class="materials-split">
+          <div class="card card-elevated">
+            <div class="group-header">
+              <span class="badge badge-ready">PRONTI SUBITO · 24–48H</span>
+              <span class="group-sub">Bobine già in sede</span>
+            </div>
+            <div class="filament-list" id="ready-filaments"></div>
+          </div>
+
+          <div class="card">
+            <div class="group-header">
+              <span class="badge badge-request">SU RICHIESTA · TEMPI EXTRA</span>
+              <span class="group-sub">Ordine dedicato della bobina</span>
+            </div>
+            <div class="request-list" id="request-filaments"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. COME FUNZIONA -->
+    <section class="section" id="come-funziona">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">// COME FUNZIONA</p>
+          <h2>Dalla consegna del file al prototipo in mano, in 4 passaggi</h2>
+        </div>
+
+        <ol class="steps-grid">
+          <li class="step-card">
+            <span class="step-num">01</span>
+            <h3>Invia il file 3D</h3>
+            <p>Mandami il file su WhatsApp o via email indicando materiale, dimensioni e data di consegna ideale.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num">02</span>
+            <h3>Preventivo gratuito</h3>
+            <p>Analizzo il modello nello slicer e ti confermo prezzo esatto, grammi, orientamento consigliato e tempi di consegna.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num">03</span>
+            <h3>Conferma e stampa</h3>
+            <p>Dopo il tuo ok parte la stampa il prima possibile, al termine della quale il pezzo viene pulito dai supporti e preparato per la consegna.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num">04</span>
+            <h3>Ritiro a mano in uni</h3>
+            <p>Concordiamo giorno e orario direttamente in università per il ritiro del modello e il pagamento alla consegna.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 5. GUIDA LAMPO PER PREPARARE IL FILE -->
+    <section class="section" id="file">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">// GUIDA LAMPO PER PREPARARE IL FILE</p>
+          <h2>Tre regole per evitare errori e risparmiare tempo</h2>
+        </div>
+
+        <div class="three-grid">
+          <article class="card">
+            <div class="card-tag">FORMATI ACCETTATI</div>
+            <h3>.STEP, .3MF o .STL</h3>
+            <ul class="clean-list">
+              <li><strong>.STEP (.stp) consigliato:</strong> mantiene curve, raccordi e fori circolari senza sfaccettature da mesh.</li>
+              <li><strong>.3MF / .STL:</strong> esporta in alta risoluzione da Rhino, SolidWorks, Fusion o Blender.</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card-tag">CONTROLLI BASE</div>
+            <h3>Scala, solidità e spessori</h3>
+            <ul class="clean-list">
+              <li><strong>Unità in millimetri (mm):</strong> verifica le quote prima dell'esportazione.</li>
+              <li><strong>Modello solido chiuso (manifold):</strong> nessuna superficie aperta, fogli singoli o facce invertite.</li>
+              <li><strong>Pareti minime ≥ 1–1,2 mm:</strong> dettagli troppo sottili rischiano di non reggere in stampa.</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card-tag">RIPARAZIONI &amp; TAGLI</div>
+            <h3>File pronti o da sistemare</h3>
+            <ul class="clean-list">
+              <li><strong>File pronti:</strong> vanno in macchina subito senza alcun costo aggiuntivo.</li>
+              <li><strong>Sezionamento o mesh da riparare:</strong> posso tagliare modelli fuori formato (con perni d'allineamento) o chiudere superfici aperte con un piccolo sovrapprezzo concordato prima.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. SPECIFICHE TECNICHE ESSENZIALI -->
+    <section class="section" id="specs">
+      <div class="container">
+        <div class="hardware-panel">
+          <div class="hardware-left">
+            <p class="section-kicker">// SPECIFICHE TECNICHE ESSENZIALI</p>
+            <h2 class="hardware-title">PRUSA CORE ONE+ <span class="accent">GEN 2</span></h2>
+            <p class="hardware-sub">
+              Architettura CoreXY a camera chiusa termocontrollata: meno vibrazioni, angoli netti,
+              superfici pulite e ripetibilità dimensionale affidabile sui pezzi tecnici.
+            </p>
+          </div>
+
+          <div class="specs-metrics">
+            <div class="metric-box">
+              <div class="metric-val">250×220×270 <span class="unit">mm</span></div>
+              <div class="metric-label">VOLUME MASSIMO DI STAMPA</div>
+              <p class="metric-note">Pezzi più grandi si possono dividere in più parti da assemblare.</p>
+            </div>
+
+            <div class="metric-box">
+              <div class="metric-val">0,05 <span class="unit">mm</span></div>
+              <div class="metric-label">ALTEZZA LAYER MINIMA</div>
+              <p class="metric-note"><strong>0,15–0,20 mm</strong> è lo standard migliore per bilanciare tempi e costi.</p>
+            </div>
+
+            <div class="metric-box">
+              <div class="metric-val">±0,1 <span class="unit">mm</span></div>
+              <div class="metric-label">PRECISIONE DIMENSIONALE</div>
+              <p class="metric-note">Riferimento reale per progettare incastri, sedi cuscinetti e giochi meccanici.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CRITERI DI PREZZO E PAGAMENTI -->
+    <section class="section" id="prezzi">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">// PREZZI TRASPARENTI &amp; PAGAMENTI</p>
+          <h2>Come nasce il preventivo e come puoi pagare</h2>
+        </div>
+
+        <div class="pricing-flow">
+          <div class="pricing-item">
+            <span class="pricing-kicker">CALCOLO PREVENTIVO</span>
+            <p class="pricing-main">Grammi di filamento + ore di stampa + eventuali supporti.</p>
+            <p class="pricing-sub">Il prezzo segue il consumo reale di materiale, la tipologia, il tempo macchina e il tempo di setup. Consegne urgenti (&lt;24h) o materiali ordinati su richiesta possono prevedere un piccolo sovrapprezzo, sempre concordato prima.</p>
+          </div>
+
+          <div class="pricing-item">
+            <span class="pricing-kicker">SOGLIA MINIMA</span>
+            <p class="pricing-main"><strong id="min-order-val">5–10 €</strong> per ordine</p>
+            <p class="pricing-sub">Copre preparazione file, calibrazione e consegna (più micro-pezzi si possono raggruppare in un'unica stampa).</p>
+          </div>
+
+          <div class="pricing-item">
+            <span class="pricing-kicker">PAGAMENTO ALLA CONSEGNA</span>
+            <p class="pricing-main" id="payment-text">Contanti · Satispay · PayPal · Bonifico istantaneo</p>
+            <p class="pricing-sub">Saldi direttamente al ritiro del modello finito.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. GALLERIA STAMPE REALI -->
+    <section class="section" id="galleria">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">// GALLERIA STAMPE REALI</p>
+          <h2>Qualità reale uscita dalla macchina</h2>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- 9. CONSEGNA, URGENZE & MINI-FAQ -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">// CONSEGNA, URGENZE &amp; FAQ</p>
+          <h2>Domande rapide prima di inviare il file</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Come avviene il ritiro in università?</summary>
+            <p>
+              Consegno a mano direttamente in sede universitaria concordando giorno e fascia oraria su WhatsApp,
+              senza spese o attese di corriere.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Ho una revisione o un esame vicino: con quanto anticipo conviene scrivere?</summary>
+            <p>
+              Idealmente almeno <strong>48–72 ore prima</strong> della consegna. Sotto sessione o prima delle revisioni
+              la coda si riempie in fretta: controlla sempre lo stato in cima alla pagina e scrivimi appena hai la bozza pronta.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>I file del mio progetto d'esame restano riservati?</summary>
+            <p>
+              Assolutamente sì. I tuoi file CAD e le foto dei tuoi prototipi <strong>non vengono mai condivisi né pubblicati</strong>
+              (nemmeno sui social o in questa galleria) senza il tuo consenso esplicito.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Posso stampare un modello più grande di 250 × 220 × 270 mm?</summary>
+            <p>
+              Sì. Possiamo sezionare il modello in più parti con incastri o sedi per spine di allineamento in modo da
+              incollarle in modo preciso dopo la stampa.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA FINALE IN STILE VOLANTINO -->
+    <section class="section section-cta-final">
+      <div class="container">
+        <div class="cta-banner">
+          <div class="cta-banner-copy">
+            <h2>HAI UN PROGETTO DA STAMPARE?</h2>
+            <p>
+              Mandami il tuo <code>.STEP</code>, <code>.3MF</code> o <code>.STL</code> e ti rispondo con stima gratuita
+              di tempi, materiale consigliato e costo esatto.
+            </p>
+          </div>
+          <div class="cta-banner-actions">
+            <a class="btn btn-dark js-wa-link" href="https://wa.me/393331694845?text=Ciao!%20Vorrei%20una%20stima%20per%20una%20stampa%203D" target="_blank" rel="noopener noreferrer">
+              <span>Scrivi su WhatsApp</span>
+            </a>
+            <a class="btn btn-dark-outline js-email-link" href="mailto:marcongiovanni03@gmail.com?subject=Preventivo%20stampa%203D%20%E2%80%94%20file%20in%20allegato">
+              <span>Scrivi via Email</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>SERVIZIO STAMPA 3D · PROTOTIPI &amp; COMPONENTI</span>
+      <span>PRUSA CORE ONE+ GEN 2 · PLA / PETG</span>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX GALLERIA -->
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Chiudi anteprima">✕</button>
+      <img id="lightbox-img" src="" alt="">
+      <div class="lightbox-caption">
+        <span class="lightbox-tag" id="lightbox-tag"></span>
+        <h3 id="lightbox-title"></h3>
+        <p id="lightbox-text"></p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
