@@ -12,7 +12,7 @@ window.SITE_CONFIG = {
     active: {
       dot: 'green',
       label: 'Attivo',
-      detail: 'Consegne in 24–48h direttamente in uni'
+      detail: 'Consegne in 24–48h · IUAV San Biagio (Vicenza)'
     },
     busy: {
       dot: 'yellow',
@@ -103,7 +103,7 @@ window.SITE_CONFIG = {
 
   // 4. PREZZI E PAGAMENTI
   pricing: {
-    minimumOrder: '5–10 €',
+    minimumOrder: '6 €',
     payments: ['Contanti', 'Satispay', 'PayPal', 'Bonifico istantaneo']
   },
 
