@@ -118,22 +118,40 @@ window.SITE_CONFIG = {
       caption: 'Geometrie sottili, pieghe nitide e dettagli definiti stampati in PLA Galaxy Black senza filamenti residui.'
     },
     {
+      src: 'img/stampa-mago-retro.jpg',
+      tag: 'PLA GALAXY BLACK · DETTAGLIO RETRO',
+      title: 'Panneggi del mantello e dettagli scolpiti',
+      caption: 'Vista posteriore della stessa stampa: pieghe morbide, capelli definiti e pulizia completa senza residui.'
+    },
+    {
       src: 'img/stampa-scocca-elettronica.jpg',
       tag: 'PLA GALAXY BLACK · FUNZIONALE',
       title: 'Scocca elettronica su misura',
       caption: 'Guscio in due metà progettato con sedi precise per scheda PCB, connettori e batteria integrata.'
     },
     {
-      src: 'img/stampa-modellino-sedia.jpg',
-      tag: 'PLA · PROTOTIPO IN SCALA',
-      title: 'Modello di studio per design del prodotto',
-      caption: 'Prototipo in scala con gambe sottili, rinforzi strutturali e geometrie nette per revisioni ed esami.'
+      src: 'img/stampa-scocca-incastro.jpg',
+      tag: 'PLA GALAXY BLACK · ACCOPPIAMENTI',
+      title: 'Incastro preciso tra le due metà',
+      caption: 'Chiusura a filo tra i due gusci con smussi uniformi, spigoli netti e tolleranze calibrate al decimo di millimetro.'
     },
     {
       src: 'img/stampa-nervature-incastri.jpg',
       tag: 'PLA · TOLLERANZE ±0,1 MM',
       title: 'Nervature, torrette viti e incastri',
       caption: 'Piastra tecnica con nervature di irrigidimento, sedi per viti e incastri a coda di rondine pronti al montaggio.'
+    },
+    {
+      src: 'img/stampa-curve-organiche.jpg',
+      tag: 'PLA GALAXY BLACK · SUPERFICI CURVE',
+      title: 'Volumi organici e superfici morbide',
+      caption: 'Raccordi curvi, sporgenze pulite su orecchie e coda e finitura satinata che maschera visivamente i layer.'
+    },
+    {
+      src: 'img/stampa-modellino-sedia.jpg',
+      tag: 'PLA · PROTOTIPO IN SCALA',
+      title: 'Modello di studio per design del prodotto',
+      caption: 'Prototipo in scala con gambe sottili, rinforzi strutturali e geometrie nette per revisioni ed esami.'
     }
   ]
 };

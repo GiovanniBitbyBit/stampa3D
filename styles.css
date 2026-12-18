@@ -822,12 +822,14 @@ code {
 
 /* 8. GALLERIA STAMPE REALI */
 .gallery-grid {
-  display: grid;
-  grid-template-columns: 1fr;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 16px;
 }
 
 .gallery-card {
+  flex: 0 1 100%;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
@@ -1130,8 +1132,8 @@ code {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .gallery-grid {
-    grid-template-columns: repeat(2, 1fr);
+  .gallery-card {
+    flex: 0 1 calc(50% - 8px);
   }
 
   .pricing-flow {
