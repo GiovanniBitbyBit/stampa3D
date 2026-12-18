@@ -112,28 +112,28 @@ window.SITE_CONFIG = {
   // e inserisci il percorso dentro `src: 'img/stampa-1.jpg'`.
   gallery: [
     {
-      src: '', // es. 'img/stampa-pla-forma.jpg'
-      tag: 'PLA · ESTETICA',
-      title: 'Superficie liscia e curve pulite',
-      caption: 'Studio di forma stampato a 0,15 mm con finitura uniforme pronta per presentazione.'
+      src: 'img/stampa-dettaglio-fine.jpg',
+      tag: 'PLA GALAXY BLACK · DETTAGLIO FINE',
+      title: 'Miniatura complessa e micro-dettagli',
+      caption: 'Geometrie sottili, pieghe nitide e dettagli definiti stampati in PLA Galaxy Black senza filamenti residui.'
     },
     {
-      src: '', // es. 'img/stampa-petg-nero.jpg'
-      tag: 'PETG · FUNZIONALE',
-      title: 'Pezzo tecnico nero pieno',
-      caption: 'Scocca robusta in PETG Recycled Black con fori e battute pronte al montaggio.'
+      src: 'img/stampa-scocca-elettronica.jpg',
+      tag: 'PLA GALAXY BLACK · FUNZIONALE',
+      title: 'Scocca elettronica su misura',
+      caption: 'Guscio in due metà progettato con sedi precise per scheda PCB, connettori e batteria integrata.'
     },
     {
-      src: '', // es. 'img/stampa-incastro.jpg'
-      tag: 'TOLLERANZE ±0,1 MM',
-      title: 'Incastri e accoppiamenti precisi',
-      caption: 'Componenti multi-parte con tolleranze calibrate per test meccanici reali.'
+      src: 'img/stampa-modellino-sedia.jpg',
+      tag: 'PLA · PROTOTIPO IN SCALA',
+      title: 'Modello di studio per design del prodotto',
+      caption: 'Prototipo in scala con gambe sottili, rinforzi strutturali e geometrie nette per revisioni ed esami.'
     },
     {
-      src: '', // es. 'img/stampa-dettaglio.jpg'
-      tag: 'DETTAGLIO FINE',
-      title: 'Geometrie sottili a 0,10 mm',
-      caption: 'Dettagli nitidi e spigoli definiti grazie alla cinematica CoreXY chiusa.'
+      src: 'img/stampa-nervature-incastri.jpg',
+      tag: 'PLA · TOLLERANZE ±0,1 MM',
+      title: 'Nervature, torrette viti e incastri',
+      caption: 'Piastra tecnica con nervature di irrigidimento, sedi per viti e incastri a coda di rondine pronti al montaggio.'
     }
   ]
 };
